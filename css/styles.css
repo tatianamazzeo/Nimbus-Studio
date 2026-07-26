@@ -1,0 +1,491 @@
+
+
+#logo-navbar {
+    width: 5rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+* {
+    font-family: "Poppins", sans-serif;
+    /*border: 1px solid red;*/
+}
+
+#text-nav-title{
+    color: #6f895d;
+}
+
+#navbar {
+    background-color: #6f895d !important;
+}
+
+#text-nav-title{
+    color: white;
+}
+.navbar .nav-link {
+    color: white;
+}
+
+.navbar .nav-link:hover {
+    color: white;
+}
+
+.navbar .nav-link.active {
+    color: white;
+}
+
+.btn-outline-success {
+    color: white; 
+    border-color: white; 
+}
+
+.btn-outline-success:hover {
+    background-color: white; 
+    border-color: white;
+    color: white;
+}
+
+#hero {
+    padding-top: 3rem;
+    padding-bottom: 60px;
+    background-color: #F8F5F0;
+}
+
+#hero h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: #1F1F1F;
+}
+
+#hero p {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin-top: 20px;
+}
+
+.hero-img {
+    max-width: 30rem;
+    width: 100%;
+}
+
+#hero .btn-primary {
+    background-color: #6f895d;
+    border-color: #6f895d;
+}
+
+#hero .btn-primary:hover {
+    background-color: #5F764F;
+    border-color: #5F764F;
+}
+
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 576px) {
+
+    #hero h1 {
+        font-size: 2.2rem;
+    }
+
+    #hero p {
+        font-size: 1rem;
+    }
+
+    .hero-img {
+        max-width: 90%;
+    }
+}
+
+#que-hacemos {
+    background-color: #F8F5F0;
+}
+
+
+.service-card {
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12) !important;
+}
+
+
+.service-icon {
+    font-size: 3rem;
+    color: #6F895D;
+}
+
+
+.service-card:hover .service-icon {
+    color: #526844;
+}
+
+
+.card-title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+
+.card-text {
+    font-size: 0.95rem;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.skill-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.skill-list li {
+    display: inline-block;
+    background-color: #F0F3EC;
+    color: #526844;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+#por-que-nosotros {
+    background-color: #ffffff;
+    padding: 100px 0;
+}
+
+#por-que-nosotros h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1F1F1F;
+}
+
+#por-que-nosotros p {
+    color: #555;
+}
+
+
+.benefit-card {
+    background-color: #F8F5F0;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+
+.benefit-icon {
+    font-size: 2.8rem;
+    color: #6F895D;
+}
+
+
+.benefit-card:hover .benefit-icon {
+    color: #526844;
+}
+
+
+.benefit-card h5 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    color: #1F1F1F;
+}
+
+#como-trabajamos {
+    background-color: #F8F5F0;
+    padding: 100px 0;
+}
+
+
+#como-trabajamos h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+
+.process-card {
+    position: relative;
+    padding: 30px 20px;
+}
+
+
+.process-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #D8CBB8;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.process-icon {
+    font-size: 2.5rem;
+    color: #6F895D;
+    margin: 15px 0;
+}
+
+
+.process-card h5 {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+
+.process-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+#sobre-mi {
+    padding: 100px 0;
+    background-color: #ffffff;
+}
+
+
+#sobre-mi h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1F1F1F;
+}
+
+
+#sobre-mi h4 {
+    color: #6F895D;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+
+#sobre-mi p {
+    color: #555;
+    line-height: 1.8;
+}
+
+
+/* Imagen */
+.profile-container {
+    display: inline-flex;
+    padding: 15px;
+    background-color: #F8F5F0;
+    border-radius: 50%;
+}
+
+
+.profile-image {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+/* Skills */
+.about-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.about-skills span {
+    background-color: #F0F3EC;
+    color: #526844;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+
+.about-skills i {
+    margin-right: 5px;
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    #sobre-mi {
+        padding: 70px 0;
+    }
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+    }
+
+    #sobre-mi h2 {
+        font-size: 2rem;
+    }
+
+}
+
+
+#preguntas-frecuentes {
+    background-color: #F8F5F0;
+    padding: 100px 0;
+}
+
+
+#preguntas-frecuentes h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1F1F1F;
+}
+
+
+.accordion-item {
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+
+.accordion-button {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    color: #1F1F1F;
+    background-color: white;
+    padding: 20px;
+}
+
+
+.accordion-button:not(.collapsed) {
+    color: #526844;
+    background-color: #F0F3EC;
+    box-shadow: none;
+}
+
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+
+.accordion-body {
+    background-color: white;
+    color: #555;
+    line-height: 1.7;
+}
+
+#footer {
+    background-color: #1F1F1F;
+    color: white;
+    padding: 60px 0 25px;
+}
+
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+
+.footer-brand img {
+    width: 45px;
+}
+
+
+#footer p {
+    color: #BDBDBD;
+}
+
+
+#footer h5 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+.social-links a {
+    color: white;
+    font-size: 1.8rem;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+
+.social-links a:hover {
+    color: #6F895D;
+}
+
+
+#footer hr {
+    border-color: rgba(255,255,255,0.2);
+    margin: 40px 0 20px;
+}
+
+
+.copyright {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.social-links a:hover,
+.social-links a {
+    text-decoration: none;
+}
+
+/* PACKS */
+
+.pack-card {
+    transition: all 0.3s ease;
+    background-color: #ffffff;
+}
+
+
+.pack-card:hover {
+    transform: translateY(-8px);
+}
+
+
+.icon-pack {
+    font-size: 2.5rem;
+}
+
+
+.featured {
+    transform: translateY(-10px);
+}
+
+
+
+.pack-card ul li {
+
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+
+}
+
+
+@media(max-width: 992px){
+
+    .featured {
+        transform: none;
+    }
+
+}
