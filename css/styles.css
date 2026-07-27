@@ -80,8 +80,6 @@
     border-color: #5F764F;
 }
 
-
-/* Ajustes para pantallas pequeñas */
 @media (max-width: 576px) {
 
     #hero h1 {
@@ -292,8 +290,6 @@ ul {
     border-radius: 50%;
 }
 
-
-/* Skills */
 .about-skills {
     display: flex;
     flex-wrap: wrap;
@@ -315,8 +311,6 @@ ul {
     margin-right: 5px;
 }
 
-
-/* Mobile */
 @media (max-width: 576px) {
 
     #sobre-mi {
@@ -450,8 +444,6 @@ ul {
     text-decoration: none;
 }
 
-/* PACKS */
-
 .pack-card {
     transition: all 0.3s ease;
     background-color: #ffffff;
@@ -481,11 +473,14 @@ ul {
 
 }
 
-
 @media(max-width: 992px){
 
     .featured {
         transform: none;
     }
 
+}
+
+a {
+    color: inherit;
 }
